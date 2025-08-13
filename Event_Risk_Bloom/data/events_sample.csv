@@ -1,0 +1,6 @@
+Date,Time,Ccy,Event,Importance,Consensus,Prior,Prob_Event
+2025-08-14,14:15,EUR,ECB rate decision,High,Refi +0bp,4.25%,0.8
+2025-08-14,14:45,EUR,ECB press conference,High,N/A,N/A,1.0
+2025-08-13,14:30,USD,US CPI (YoY),High,3.2%,3.0%,1.0
+2025-08-21,08:00,GBP,UK Retail Sales (MoM),Medium,0.3%,0.2%,1.0
+2025-08-20,10:00,PLN,Poland CPI (Flash),High,4.4%,4.2%,1.0

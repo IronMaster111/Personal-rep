@@ -1,0 +1,50 @@
+[
+  {
+    "ccy": "EUR",
+    "segment": "Eksporterzy EUR",
+    "pair": "EURPLN",
+    "exposure_band": "5–20 mln",
+    "instrument": "Forward 1–3M",
+    "recentness": "Medium"
+  },
+  {
+    "ccy": "EUR",
+    "segment": "Eksporterzy EUR",
+    "pair": "EURPLN",
+    "exposure_band": "20–50 mln",
+    "instrument": "Forward 3–6M",
+    "recentness": "High"
+  },
+  {
+    "ccy": "USD",
+    "segment": "Importerzy USD",
+    "pair": "USDPLN",
+    "exposure_band": "10–30 mln",
+    "instrument": "NDF 1–3M",
+    "recentness": "Medium"
+  },
+  {
+    "ccy": "USD",
+    "segment": "Eksporterzy USD",
+    "pair": "EURUSD",
+    "exposure_band": "10–25 mln",
+    "instrument": "Zero-cost collar 3M",
+    "recentness": "Medium"
+  },
+  {
+    "ccy": "GBP",
+    "segment": "Importerzy GBP",
+    "pair": "GBPPLN",
+    "exposure_band": "5–15 mln",
+    "instrument": "Forward 1–2M",
+    "recentness": "Low"
+  },
+  {
+    "ccy": "PLN",
+    "segment": "Eksporterzy EUR",
+    "pair": "EURPLN",
+    "exposure_band": "5–20 mln",
+    "instrument": "Forward 1–3M",
+    "recentness": "Medium"
+  }
+]

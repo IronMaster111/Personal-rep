@@ -1,0 +1,9 @@
+Rank,When_to_call_local,Ccy,Event,Pair,Recommendation,ExpectedMove_%,Prob_Event,Score
+1,2025-08-14 14:15,EUR,ECB press conference,EURPLN,Warto zadzwonić do Eksporterzy EUR z ekspozycją 20–50 mln korzystających z Forward 3–6M — przed wydarzeniem: ECB press conference. Konsensus: nan% (brak estymacji biasu).,1.0,1.0,85
+2,2025-08-14 13:45,EUR,ECB rate decision,EURPLN,Warto zadzwonić do Eksporterzy EUR z ekspozycją 20–50 mln korzystających z Forward 3–6M — przed wydarzeniem: ECB rate decision. Poprzednio: 4.25% (brak konsensusu).,1.0,0.8,81
+3,2025-08-13 14:00,USD,US CPI (YoY),EURUSD,"Warto zadzwonić do Eksporterzy USD z ekspozycją 10–25 mln korzystających z Zero-cost collar 3M — przed wydarzeniem: US CPI (YoY). Konsensus: 3.2%, bias: -2.94% → nasza projekcja: 3.11%.",1.0,1.0,80
+4,2025-08-14 14:15,EUR,ECB press conference,EURPLN,Warto zadzwonić do Eksporterzy EUR z ekspozycją 5–20 mln korzystających z Forward 1–3M — przed wydarzeniem: ECB press conference. Konsensus: nan% (brak estymacji biasu).,1.0,1.0,68
+5,2025-08-20 09:30,PLN,Poland CPI (Flash),EURPLN,"Warto zadzwonić do Eksporterzy EUR z ekspozycją 5–20 mln korzystających z Forward 1–3M — przed wydarzeniem: Poland CPI (Flash). Konsensus: 4.4%, bias: -2.33% → nasza projekcja: 4.3%.",1.0,1.0,68
+6,2025-08-14 13:45,EUR,ECB rate decision,EURPLN,Warto zadzwonić do Eksporterzy EUR z ekspozycją 5–20 mln korzystających z Forward 1–3M — przed wydarzeniem: ECB rate decision. Poprzednio: 4.25% (brak konsensusu).,1.0,0.8,64
+7,2025-08-13 14:00,USD,US CPI (YoY),USDPLN,"Warto zadzwonić do Importerzy USD z ekspozycją 10–30 mln korzystających z NDF 1–3M — przed wydarzeniem: US CPI (YoY). Konsensus: 3.2%, bias: -2.94% → nasza projekcja: 3.11%.",1.0,1.0,60
+8,2025-08-21 07:30,GBP,UK Retail Sales (MoM),GBPPLN,"Warto zadzwonić do Importerzy GBP z ekspozycją 5–15 mln korzystających z Forward 1–2M — przed wydarzeniem: UK Retail Sales (MoM). Konsensus: 0.3%, bias: -3.0% → nasza projekcja: 0.29%.",0.6,1.0,59
